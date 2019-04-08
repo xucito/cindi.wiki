@@ -26,8 +26,4 @@ Through the use of queues and a in-memory DB (Redis) the orchestration of differ
 - Fault-tolerance: where-in a failed step will not cause issues to the overall automation but still being centrally tracked and managed
 - Traceable Parallelism: Tasks are run within their own owner however by scaling out owners, tasks can be run in parallel even within the same sequence for automation while still being completed isolated and traceable.
 
-## Credited Projects
 
-Material 2- https://github.com/angular/material2
-
-.NET Core -https://github.com/dotnet/core
