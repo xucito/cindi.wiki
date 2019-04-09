@@ -1,3 +1,17 @@
+# Running in Docker
+
+To quickly get started you can simply run
+
+`docker run -p 5022:80 xucito/cindi:1.0`
+
+Cindi can than be browsed at:
+
+Portal: http://localhost:5022
+
+API Documentation: http://localhost:5022/swagger
+
+*Note: Default username and password is **admin** and **PleaseChangeMe** respectively*
+
 # Startup
 
 Set neccessary settings for your **first node**
