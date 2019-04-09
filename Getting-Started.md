@@ -12,6 +12,8 @@ API Documentation: http://localhost:5022/swagger
 
 *Note: Default username and password is **admin** and **PleaseChangeMe** respectively*
 
+> Data for Cindi is stored at "/data" path, mount a volume to have persistence of data.
+
 # Startup
 
 Set neccessary settings for your **first node**
