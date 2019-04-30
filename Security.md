@@ -29,3 +29,7 @@ Bot keys are made up of 6 components
 |Id | Safe identifier used to reference the bot in the database|
 |IsDisabled| Whether the key can be used|
 
+# Step Secrets
+
+Step secrets are decryptable by the original creator of the secret. The exception is a referenced secret, referenced secrets cannot be decrypted.
+
